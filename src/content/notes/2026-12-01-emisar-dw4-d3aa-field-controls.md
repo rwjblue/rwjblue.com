@@ -3,6 +3,7 @@ title: From Phone Light to Hank Lights
 date: 2026-12-01
 summary: "A DW4 headlamp for POTA, a D3AA for everyday carry, and the Anduril controls I use on both."
 visibility: public
+shareImage: /images/radio/2026-12-01-emisar-dw4-d3aa-field-controls/share.jpg
 emisarControls: true
 tags:
   - radio

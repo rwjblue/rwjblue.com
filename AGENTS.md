@@ -41,6 +41,11 @@
   `mise run build` before reporting completion.
 - If visual layout changes are made, also verify the page in a browser at mobile
   and desktop widths.
+- Before publishing a new note, visually inspect its social share image at
+  link-preview size (about 600 x 315 pixels), including the generated default
+  when used. Check the crop and readability, and confirm the built page's
+  `og:image` and `twitter:image` point to the intended image. See the
+  [note-authoring skill](.agents/skills/note-authoring/SKILL.md).
 
 ## Deployment Notes
 - Deployment is handled by Cloudflare Workers Static Assets with Wrangler.
