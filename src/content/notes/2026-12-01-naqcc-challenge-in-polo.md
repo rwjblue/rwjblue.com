@@ -65,7 +65,9 @@ so plenty of the callsigns I'd use for the challenge were already in my
 log. The new extension system gave me a way to contribute a tool of my own.
 I built the **NAQCC Monthly Challenges** extension to pull those contacts
 together. A 5-watt CW contact from home and one from a park can help spell
-the same phrase, even if I logged them in separate operations.
+the same phrase, even if I logged them in separate operations. The extension
+is open source under the [Mozilla Public License 2.0](https://github.com/rwjblue/ham2k-n1rwj-extensions/blob/main/LICENSE).
+[Source code on GitHub](https://github.com/rwjblue/ham2k-n1rwj-extensions)
 
 [![The November challenge pane shows two of four phrases complete across 34 qualifying stations in two operations.](/images/radio/2026-12-01-naqcc-challenge-in-polo/naqcc-board.webp)](/images/radio/2026-12-01-naqcc-challenge-in-polo/naqcc-board.webp)
 
