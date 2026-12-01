@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import { Content as EmisarControls } from "../../components/EmisarControls.md";
 import GeoJsonBoundaryMap from "../../components/GeoJsonBoundaryMap.astro";
 import NcdxfBeaconMap from "../../components/NcdxfBeaconMap.astro";
 import PotaContactMap from "../../components/PotaContactMap.astro";
@@ -138,6 +139,7 @@ const seriesContext = isPreview
     {contactMap && <PotaContactMap map={contactMap} />}
     {note.data.boundaryMap && <GeoJsonBoundaryMap map={note.data.boundaryMap} />}
     <Content />
+    {note.data.emisarControls && <EmisarControls />}
     {seriesContext && <SeriesNavigation context={seriesContext} />}
     {!isPreview && <RelatedContent currentType="note" currentId={note.id} />}
   </article>

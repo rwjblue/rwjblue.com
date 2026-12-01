@@ -2,6 +2,7 @@ import rss from "@astrojs/rss";
 import type { CollectionEntry } from "astro:content";
 import MarkdownIt from "markdown-it";
 import sanitizeHtml from "sanitize-html";
+import emisarControls from "../components/EmisarControls.md?raw";
 import { notePublicationDate } from "../lib/note-publication";
 import { compareNotesNewestFirst, getPublicNotes } from "../lib/notes";
 import { SITE_URL } from "../lib/structured-data";
@@ -41,8 +42,11 @@ const absoluteAttribute = (value: string | undefined, baseUrl: string) => {
 
 const renderContent = (note: NoteEntry) => {
   const noteUrl = canonicalUrlForNote(note);
+  const body = note.data.emisarControls
+    ? `${note.body}\n\n${emisarControls}`
+    : note.body;
 
-  return sanitizeHtml(parser.render(note.body), {
+  return sanitizeHtml(parser.render(body), {
     allowedTags: sanitizeHtml.defaults.allowedTags.concat(["img"]),
     allowedAttributes: {
       ...sanitizeHtml.defaults.allowedAttributes,

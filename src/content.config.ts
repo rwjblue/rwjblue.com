@@ -22,6 +22,7 @@ const notes = defineCollection({
     summary: z.string(),
     visibility: z.enum(["public", "unlisted", "draft"]).default("public"),
     shareImage: z.string().optional(),
+    emisarControls: z.boolean().optional(),
     beaconMap: z.boolean().optional(),
     contactMap: z.string().optional(),
     boundaryMap: z
@@ -97,6 +98,7 @@ const equipment = defineCollection({
     imageAlt: z.string().optional(),
     imageSourceName: z.string().optional(),
     imageSourceUrl: z.string().url().optional(),
+    emisarControls: z.boolean().optional(),
   }),
 });
 
