@@ -2,7 +2,7 @@
 title: Power Logger for W1AW/1 WAS250
 date: 2026-12-02
 summary: Connect an Elecraft K4 and load my CW setup for a Rhode Island WAS250 shift as W1AW/1.
-shareImage: /images/radio/2026-12-02-power-logger-w1aw-1/share.png
+shareImage: /images/radio/2026-12-02-power-logger-w1aw-1/share.png?v=2
 tags:
   - ham-radio
   - america250
@@ -17,7 +17,7 @@ Logger set up for a W1AW/1 CW shift during Rhode Island's WAS250 activation.
 I figured I'd share the same setup I use with my K4D, including the CW messages
 I send from the keyboard and the layout I use while logging.
 
-![Power Logger during a W1AW/1 CW shift. The K4 Band Scope spans the top, the QSO list and entry fields sit below on the left, and My Signal occupies the right.](/images/radio/2026-12-02-power-logger-w1aw-1/operation-layout.webp)
+![Power Logger during a W1AW/1 CW shift. Band Scope spans the top, the QSO log and CW buttons sit below on the left, and My Signal shows recent Reverse Beacon Network reports in a map and receiver list on the right.](/images/radio/2026-12-02-power-logger-w1aw-1/operation-layout.webp?v=2)
 
 ## 1. Install Power Logger
 
@@ -202,7 +202,8 @@ on the K4 and Band Scope follows the radio.
 
 Open **My Signal** in the lower-right pane. In its slider settings, leave
 **Watch callsign** and **Map origin grid** blank to follow the operation's
-callsign and location. I use **Map** and a **15 min** window. Set **Band** to
+callsign and location. Select **Both** to show the map and receiver list
+together, as in the screenshot. I use a **15 min** window. Set **Band** to
 **All bands** or pick the band you're working. Reports show up after a skimmer
 hears your CQ and the panel receives its report.
 [My Signal setup and options](https://github.com/rwjblue/ham2k-n1rwj-extensions/tree/main/extensions/tools/n1rwj-rbn#install-and-open-the-panel)

@@ -9,7 +9,8 @@ const images = new URL(
 const screenshot = await sharp(fileURLToPath(new URL("operation-layout.webp", images)))
   .resize({ width: 672 })
   .png()
-  .toBuffer();
+  .toBuffer({ resolveWithObject: true });
+const screenshotTop = Math.round((630 - screenshot.info.height) / 2);
 
 const card = Buffer.from(`
   <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
@@ -28,11 +29,11 @@ const card = Buffer.from(`
     <text x="56" y="313" class="app">Power Logger</text>
     <text x="56" y="374" class="description">Elecraft K4 · CW messages</text>
     <text x="56" y="543" class="author">N1RWJ</text>
-    <rect x="472" y="110" width="688" height="408" rx="12" fill="#203e4a" stroke="#47717e" stroke-width="2"/>
+    <rect x="472" y="${screenshotTop - 8}" width="688" height="${screenshot.info.height + 16}" rx="12" fill="#203e4a" stroke="#47717e" stroke-width="2"/>
   </svg>
 `);
 
 await sharp(card)
-  .composite([{ input: screenshot, left: 480, top: 118 }])
+  .composite([{ input: screenshot.data, left: 480, top: screenshotTop }])
   .png({ compressionLevel: 9 })
   .toFile(fileURLToPath(new URL("share.png", images)));
