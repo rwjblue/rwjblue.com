@@ -2,6 +2,7 @@
 title: Power Logger for W1AW/1 WAS250
 date: 2026-12-02
 summary: Connect an Elecraft K4 and load my CW setup for a Rhode Island WAS250 shift as W1AW/1.
+shareImage: /images/radio/2026-12-02-power-logger-w1aw-1/share.png
 tags:
   - ham-radio
   - america250
@@ -168,22 +169,42 @@ or click the message button in Power Logger.
    **My Signal** panel shows which Reverse Beacon Network receivers have
    heard the station's CW. [N1RWJ RBN catalog listing](https://catalog.ham2k.net/extensions/n1rwj-rbn?channel=stable)
 2. Open the operation in a wide desktop window. Click the grid icon in the
-   upper-right corner for **Edit Layout**. In a narrow window, find it under
-   **Tools**. If it is hidden, turn on **Enable Layout Customization** in
-   Settings.
-3. Click **Add a Panel** and add **Band Scope**. Drag its tab to the outer
-   top edge of the layout and drop it when the highlight spans the full
-   width. Drag the divider until the scope takes up about the top third.
-4. Add **My Signal**. Put its tab beside **Map** in the lower-right pane,
-   leaving the QSO list and logging fields on the left. Click **Save Layout**.
+   upper-right corner to **Edit Layout**. In a narrow window, look under
+   **Tools**. If the control is hidden, turn on **Enable Layout Customization**
+   in Settings.
+3. Click **+** in the layout toolbar to open **Add a Panel**. Search for
+   **Band Scope**, then click **+** beside it.
 
-![The Add a Panel menu in Power Logger, with a plus button next to the RBN My Signal panel.](/images/radio/2026-12-02-power-logger-w1aw-1/add-my-signal.webp)
+   [![The Add a Panel menu with Band Scope and its plus button.](/images/radio/2026-12-02-power-logger-w1aw-1/add-band-scope.webp)](/images/radio/2026-12-02-power-logger-w1aw-1/add-band-scope.webp)
 
-Choose **Main** in Band Scope and open **My Signal** below it. In My Signal's
-slider settings, leave **Watch callsign** and **Map origin grid** blank. It
-will use `W1AW/1` and the location from the operation. The screenshot at the
-top uses the **Map** view, **All bands**, and a **15 min** window. Skimmer reports
-arrive when a receiver hears your CQ and the panel can reach its feed.
+4. Grab the **Band Scope** tab and drag it to the thin strip just below the
+   operation toolbar. Aim to either side of the red trash icon. Release when
+   the strip lights up across both columns. A highlight over one pane splits
+   only that pane. Drag the horizontal divider to give Band Scope about a
+   third of the window height.
+
+   [![Dragging Band Scope to the highlighted strip above both the QSO and Spots panes.](/images/radio/2026-12-02-power-logger-w1aw-1/band-scope-drop-target.webp)](/images/radio/2026-12-02-power-logger-w1aw-1/band-scope-drop-target.webp)
+
+5. Click **+** in the layout toolbar again and add **My Signal**. Keep its
+   tab beside **Map** in the lower-right pane. If it lands elsewhere, drag it
+   onto that pane's tab strip. Click **Save** in the upper-right corner.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/radio/2026-12-02-power-logger-w1aw-1/saved-band-scope-layout.webp" type="image/webp">
+  <img src="/images/radio/2026-12-02-power-logger-w1aw-1/layout-walkthrough.gif" alt="Power Logger layout walkthrough. Open Edit Layout, add Band Scope, drag it above both columns, resize it, add My Signal next to Map, and click Save." width="960" height="556" loading="lazy">
+</picture>
+
+The demo uses a placeholder radio. With the K4 connected, Band Scope fills
+in with the radio's spectrum and waterfall.
+
+Choose **Main** in Band Scope to follow the K4's main receiver. Change bands
+on the K4 and Band Scope follows the radio.
+
+Open **My Signal** in the lower-right pane. In its slider settings, leave
+**Watch callsign** and **Map origin grid** blank to follow the operation's
+callsign and location. I use **Map** and a **15 min** window. Set **Band** to
+**All bands** or pick the band you're working. Reports show up after a skimmer
+hears your CQ and the panel receives its report.
 [My Signal setup and options](https://github.com/rwjblue/ham2k-n1rwj-extensions/tree/main/extensions/tools/n1rwj-rbn#install-and-open-the-panel)
 
 ## 7. Export the shift log
