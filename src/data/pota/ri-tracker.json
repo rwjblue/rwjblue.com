@@ -1,38 +1,15 @@
 {
-  "generatedAt": "2026-11-21T13:43:57.314Z",
+  "generatedAt": "2026-12-05T14:51:23.469Z",
   "callsigns": [
     "N1RWJ"
   ],
   "summary": {
-    "completed": 58,
-    "remaining": 3,
+    "completed": 59,
+    "remaining": 2,
     "total": 61,
-    "percentComplete": 95
+    "percentComplete": 97
   },
   "references": [
-    {
-      "reference": "US-10541",
-      "name": "Gull Cove State Recreation Area",
-      "latitude": 41.6339,
-      "longitude": -71.231,
-      "grid": "FN41jp",
-      "locationDesc": "US-RI",
-      "counties": [
-        "Newport County"
-      ],
-      "status": "remaining",
-      "href": "/radio/pota/US-10541/",
-      "potaUrl": "https://pota.app/#/park/US-10541",
-      "firstActivation": null,
-      "latestActivation": null,
-      "activationCount": 0,
-      "notes": [],
-      "publicStats": {
-        "attempts": 130,
-        "activations": 129,
-        "qsos": 5140
-      }
-    },
     {
       "reference": "US-6980",
       "name": "Beach Pond Wildlife Management Area",
@@ -74,9 +51,158 @@
       "activationCount": 0,
       "notes": [],
       "publicStats": {
-        "attempts": 54,
-        "activations": 49,
-        "qsos": 1482
+        "attempts": 55,
+        "activations": 50,
+        "qsos": 1494
+      }
+    },
+    {
+      "reference": "US-10541",
+      "name": "Gull Cove State Recreation Area",
+      "latitude": 41.6339,
+      "longitude": -71.231,
+      "grid": "FN41jp",
+      "locationDesc": "US-RI",
+      "counties": [
+        "Newport County"
+      ],
+      "status": "completed",
+      "href": "/radio/pota/US-10541/",
+      "potaUrl": "https://pota.app/#/park/US-10541",
+      "firstActivation": {
+        "reference": "US-10541",
+        "park": "Gull Cove State Recreation Area",
+        "date": "2026-11-25",
+        "callsign": "N1RWJ",
+        "qsos": {
+          "total": 125,
+          "cw": 83,
+          "data": 0,
+          "phone": 42
+        },
+        "source": "profile"
+      },
+      "latestActivation": {
+        "reference": "US-10541",
+        "park": "Gull Cove State Recreation Area",
+        "date": "2026-11-25",
+        "callsign": "N1RWJ",
+        "qsos": {
+          "total": 125,
+          "cw": 83,
+          "data": 0,
+          "phone": 42
+        },
+        "source": "profile"
+      },
+      "activationCount": 1,
+      "notes": [],
+      "publicStats": {
+        "attempts": 131,
+        "activations": 130,
+        "qsos": 5265
+      }
+    },
+    {
+      "reference": "US-10543",
+      "name": "Patriots Park State Historic Site",
+      "latitude": 41.6018,
+      "longitude": -71.2583,
+      "grid": "FN41io",
+      "locationDesc": "US-RI",
+      "counties": [
+        "Newport County"
+      ],
+      "status": "completed",
+      "href": "/radio/pota/US-10543/",
+      "potaUrl": "https://pota.app/#/park/US-10543",
+      "firstActivation": {
+        "reference": "US-10543",
+        "park": "Patriots Park State Historic Site",
+        "date": "2026-02-28",
+        "callsign": "N1RWJ",
+        "qsos": {
+          "total": 11,
+          "cw": 0,
+          "data": 0,
+          "phone": 11
+        },
+        "source": "backfill"
+      },
+      "latestActivation": {
+        "reference": "US-10543",
+        "park": "Patriots Park State Historic Site",
+        "date": "2026-11-25",
+        "callsign": "N1RWJ",
+        "qsos": {
+          "total": 61,
+          "cw": 61,
+          "data": 0,
+          "phone": 0
+        },
+        "source": "profile"
+      },
+      "activationCount": 2,
+      "notes": [],
+      "publicStats": {
+        "attempts": 91,
+        "activations": 91,
+        "qsos": 3116
+      }
+    },
+    {
+      "reference": "US-4582",
+      "name": "Washington-Rochambeau Revolutionary Route National Historic Trail",
+      "latitude": 41.312,
+      "longitude": -73.9709,
+      "grid": "FN31ah",
+      "locationDesc": "US-CT,US-DC,US-DE,US-MA,US-MD,US-NJ,US-NY,US-PA,US-RI,US-VA",
+      "counties": [
+        "Bristol County",
+        "Kent County",
+        "Newport County",
+        "Providence County"
+      ],
+      "mapPoint": {
+        "latitude": 41.7445710002769,
+        "longitude": -71.594458000176,
+        "notes": "Reviewed map point on the NPS Rhode Island route segment near the center of the state. The official POTA coordinate represents the multi-state trail and is outside Rhode Island."
+      },
+      "status": "completed",
+      "href": "/radio/pota/US-4582/",
+      "potaUrl": "https://pota.app/#/park/US-4582",
+      "firstActivation": {
+        "reference": "US-4582",
+        "park": "Washington-Rochambeau Revolutionary Route National Historic Trail",
+        "date": "2026-02-28",
+        "callsign": "N1RWJ",
+        "qsos": {
+          "total": 11,
+          "cw": 0,
+          "data": 0,
+          "phone": 11
+        },
+        "source": "backfill"
+      },
+      "latestActivation": {
+        "reference": "US-4582",
+        "park": "Washington-Rochambeau Revolutionary Route National Historic Trail",
+        "date": "2026-11-25",
+        "callsign": "N1RWJ",
+        "qsos": {
+          "total": 61,
+          "cw": 61,
+          "data": 0,
+          "phone": 0
+        },
+        "source": "profile"
+      },
+      "activationCount": 4,
+      "notes": [],
+      "publicStats": {
+        "attempts": 2933,
+        "activations": 2874,
+        "qsos": 121452
       }
     },
     {
@@ -241,9 +367,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 74,
-        "activations": 73,
-        "qsos": 2418
+        "attempts": 76,
+        "activations": 75,
+        "qsos": 2564
       }
     },
     {
@@ -295,9 +421,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 44,
-        "activations": 44,
-        "qsos": 1928
+        "attempts": 45,
+        "activations": 45,
+        "qsos": 2090
       }
     },
     {
@@ -410,9 +536,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 367,
-        "activations": 366,
-        "qsos": 15489
+        "attempts": 368,
+        "activations": 367,
+        "qsos": 15534
       }
     },
     {
@@ -457,9 +583,9 @@
       "activationCount": 2,
       "notes": [],
       "publicStats": {
-        "attempts": 111,
-        "activations": 105,
-        "qsos": 4144
+        "attempts": 113,
+        "activations": 107,
+        "qsos": 4226
       }
     },
     {
@@ -504,9 +630,9 @@
       "activationCount": 3,
       "notes": [],
       "publicStats": {
-        "attempts": 178,
-        "activations": 167,
-        "qsos": 6301
+        "attempts": 180,
+        "activations": 169,
+        "qsos": 6377
       }
     },
     {
@@ -551,64 +677,9 @@
       "activationCount": 4,
       "notes": [],
       "publicStats": {
-        "attempts": 165,
-        "activations": 162,
-        "qsos": 5796
-      }
-    },
-    {
-      "reference": "US-4582",
-      "name": "Washington-Rochambeau Revolutionary Route National Historic Trail",
-      "latitude": 41.312,
-      "longitude": -73.9709,
-      "grid": "FN31ah",
-      "locationDesc": "US-CT,US-DC,US-DE,US-MA,US-MD,US-NJ,US-NY,US-PA,US-RI,US-VA",
-      "counties": [
-        "Bristol County",
-        "Kent County",
-        "Newport County",
-        "Providence County"
-      ],
-      "mapPoint": {
-        "latitude": 41.7445710002769,
-        "longitude": -71.594458000176,
-        "notes": "Reviewed map point on the NPS Rhode Island route segment near the center of the state. The official POTA coordinate represents the multi-state trail and is outside Rhode Island."
-      },
-      "status": "completed",
-      "href": "/radio/pota/US-4582/",
-      "potaUrl": "https://pota.app/#/park/US-4582",
-      "firstActivation": {
-        "reference": "US-4582",
-        "park": "Washington-Rochambeau Revolutionary Route National Historic Trail",
-        "date": "2026-02-28",
-        "callsign": "N1RWJ",
-        "qsos": {
-          "total": 11,
-          "cw": 0,
-          "data": 0,
-          "phone": 11
-        },
-        "source": "backfill"
-      },
-      "latestActivation": {
-        "reference": "US-4582",
-        "park": "Washington-Rochambeau Revolutionary Route National Historic Trail",
-        "date": "2026-09-16",
-        "callsign": "N1RWJ",
-        "qsos": {
-          "total": 10,
-          "cw": 10,
-          "data": 0,
-          "phone": 0
-        },
-        "source": "profile"
-      },
-      "activationCount": 3,
-      "notes": [],
-      "publicStats": {
-        "attempts": 2909,
-        "activations": 2851,
-        "qsos": 120664
+        "attempts": 166,
+        "activations": 163,
+        "qsos": 5826
       }
     },
     {
@@ -653,9 +724,9 @@
       "activationCount": 2,
       "notes": [],
       "publicStats": {
-        "attempts": 361,
-        "activations": 354,
-        "qsos": 13627
+        "attempts": 362,
+        "activations": 355,
+        "qsos": 13661
       }
     },
     {
@@ -754,9 +825,9 @@
       "activationCount": 2,
       "notes": [],
       "publicStats": {
-        "attempts": 121,
-        "activations": 120,
-        "qsos": 4962
+        "attempts": 122,
+        "activations": 121,
+        "qsos": 5022
       }
     },
     {
@@ -908,9 +979,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 74,
-        "activations": 71,
-        "qsos": 2628
+        "attempts": 75,
+        "activations": 72,
+        "qsos": 2710
       }
     },
     {
@@ -1009,9 +1080,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 143,
-        "activations": 142,
-        "qsos": 4276
+        "attempts": 146,
+        "activations": 145,
+        "qsos": 4442
       }
     },
     {
@@ -1063,9 +1134,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 229,
-        "activations": 216,
-        "qsos": 9550
+        "attempts": 234,
+        "activations": 220,
+        "qsos": 9748
       }
     },
     {
@@ -1278,9 +1349,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 192,
-        "activations": 186,
-        "qsos": 7850
+        "attempts": 195,
+        "activations": 189,
+        "qsos": 7991
       }
     },
     {
@@ -1332,9 +1403,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 150,
-        "activations": 144,
-        "qsos": 7339
+        "attempts": 151,
+        "activations": 145,
+        "qsos": 7362
       }
     },
     {
@@ -1494,9 +1565,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 81,
-        "activations": 81,
-        "qsos": 3034
+        "attempts": 85,
+        "activations": 84,
+        "qsos": 3176
       }
     },
     {
@@ -1548,9 +1619,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 172,
-        "activations": 153,
-        "qsos": 4147
+        "attempts": 173,
+        "activations": 154,
+        "qsos": 4157
       }
     },
     {
@@ -1710,9 +1781,9 @@
         }
       ],
       "publicStats": {
-        "attempts": 128,
-        "activations": 121,
-        "qsos": 2840
+        "attempts": 139,
+        "activations": 131,
+        "qsos": 2993
       }
     },
     {
@@ -1858,9 +1929,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 58,
-        "activations": 58,
-        "qsos": 1770
+        "attempts": 59,
+        "activations": 59,
+        "qsos": 1794
       }
     },
     {
@@ -1905,9 +1976,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 120,
-        "activations": 117,
-        "qsos": 5019
+        "attempts": 122,
+        "activations": 119,
+        "qsos": 5123
       }
     },
     {
@@ -2093,9 +2164,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 604,
-        "activations": 566,
-        "qsos": 24593
+        "attempts": 607,
+        "activations": 569,
+        "qsos": 24693
       }
     },
     {
@@ -2140,9 +2211,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 116,
-        "activations": 115,
-        "qsos": 4089
+        "attempts": 118,
+        "activations": 117,
+        "qsos": 4161
       }
     },
     {
@@ -2282,9 +2353,9 @@
       "activationCount": 2,
       "notes": [],
       "publicStats": {
-        "attempts": 195,
-        "activations": 193,
-        "qsos": 7661
+        "attempts": 197,
+        "activations": 195,
+        "qsos": 7712
       }
     },
     {
@@ -2471,9 +2542,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 455,
-        "activations": 450,
-        "qsos": 15558
+        "attempts": 456,
+        "activations": 451,
+        "qsos": 15593
       }
     },
     {
@@ -2659,56 +2730,9 @@
       "activationCount": 2,
       "notes": [],
       "publicStats": {
-        "attempts": 81,
-        "activations": 73,
-        "qsos": 1717
-      }
-    },
-    {
-      "reference": "US-10543",
-      "name": "Patriots Park State Historic Site",
-      "latitude": 41.6018,
-      "longitude": -71.2583,
-      "grid": "FN41io",
-      "locationDesc": "US-RI",
-      "counties": [
-        "Newport County"
-      ],
-      "status": "completed",
-      "href": "/radio/pota/US-10543/",
-      "potaUrl": "https://pota.app/#/park/US-10543",
-      "firstActivation": {
-        "reference": "US-10543",
-        "park": "Patriots Park State Historic Site",
-        "date": "2026-02-28",
-        "callsign": "N1RWJ",
-        "qsos": {
-          "total": 11,
-          "cw": 0,
-          "data": 0,
-          "phone": 11
-        },
-        "source": "backfill"
-      },
-      "latestActivation": {
-        "reference": "US-10543",
-        "park": "Patriots Park State Historic Site",
-        "date": "2026-02-28",
-        "callsign": "N1RWJ",
-        "qsos": {
-          "total": 11,
-          "cw": 0,
-          "data": 0,
-          "phone": 11
-        },
-        "source": "backfill"
-      },
-      "activationCount": 1,
-      "notes": [],
-      "publicStats": {
-        "attempts": 89,
-        "activations": 89,
-        "qsos": 2993
+        "attempts": 83,
+        "activations": 75,
+        "qsos": 1837
       }
     },
     {
@@ -2800,9 +2824,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 184,
-        "activations": 179,
-        "qsos": 7014
+        "attempts": 185,
+        "activations": 180,
+        "qsos": 7077
       }
     },
     {
@@ -2847,9 +2871,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 192,
-        "activations": 187,
-        "qsos": 7107
+        "attempts": 193,
+        "activations": 188,
+        "qsos": 7146
       }
     },
     {
@@ -2988,9 +3012,9 @@
       "activationCount": 1,
       "notes": [],
       "publicStats": {
-        "attempts": 83,
-        "activations": 81,
-        "qsos": 2209
+        "attempts": 84,
+        "activations": 82,
+        "qsos": 2226
       }
     }
   ]

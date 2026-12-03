@@ -2196,6 +2196,45 @@
         "phone": 0
       },
       "source": "profile"
+    },
+    {
+      "reference": "US-10543",
+      "park": "Patriots Park State Historic Site",
+      "date": "2026-11-25",
+      "callsign": "N1RWJ",
+      "qsos": {
+        "total": 61,
+        "cw": 61,
+        "data": 0,
+        "phone": 0
+      },
+      "source": "profile"
+    },
+    {
+      "reference": "US-4582",
+      "park": "Washington-Rochambeau Revolutionary Route National Historic Trail",
+      "date": "2026-11-25",
+      "callsign": "N1RWJ",
+      "qsos": {
+        "total": 61,
+        "cw": 61,
+        "data": 0,
+        "phone": 0
+      },
+      "source": "profile"
+    },
+    {
+      "reference": "US-10541",
+      "park": "Gull Cove State Recreation Area",
+      "date": "2026-11-25",
+      "callsign": "N1RWJ",
+      "qsos": {
+        "total": 125,
+        "cw": 83,
+        "data": 0,
+        "phone": 42
+      },
+      "source": "profile"
     }
   ]
 }

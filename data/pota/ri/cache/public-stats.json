@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T13:43:55.258Z",
+  "generatedAt": "2026-12-05T14:51:23.066Z",
   "parks": [
     {
       "reference": "US-0513",
@@ -15,33 +15,33 @@
     },
     {
       "reference": "US-0515",
-      "attempts": 172,
-      "activations": 153,
-      "qsos": 4147
+      "attempts": 173,
+      "activations": 154,
+      "qsos": 4157
     },
     {
       "reference": "US-0516",
-      "attempts": 192,
-      "activations": 186,
-      "qsos": 7850
+      "attempts": 195,
+      "activations": 189,
+      "qsos": 7991
     },
     {
       "reference": "US-0517",
-      "attempts": 58,
-      "activations": 58,
-      "qsos": 1770
+      "attempts": 59,
+      "activations": 59,
+      "qsos": 1794
     },
     {
       "reference": "US-0789",
-      "attempts": 81,
-      "activations": 73,
-      "qsos": 1717
+      "attempts": 83,
+      "activations": 75,
+      "qsos": 1837
     },
     {
       "reference": "US-10541",
-      "attempts": 130,
-      "activations": 129,
-      "qsos": 5140
+      "attempts": 131,
+      "activations": 130,
+      "qsos": 5265
     },
     {
       "reference": "US-10542",
@@ -51,9 +51,9 @@
     },
     {
       "reference": "US-10543",
-      "attempts": 89,
-      "activations": 89,
-      "qsos": 2993
+      "attempts": 91,
+      "activations": 91,
+      "qsos": 3116
     },
     {
       "reference": "US-10544",
@@ -75,9 +75,9 @@
     },
     {
       "reference": "US-10547",
-      "attempts": 116,
-      "activations": 115,
-      "qsos": 4089
+      "attempts": 118,
+      "activations": 117,
+      "qsos": 4161
     },
     {
       "reference": "US-10548",
@@ -93,15 +93,15 @@
     },
     {
       "reference": "US-2869",
-      "attempts": 83,
-      "activations": 81,
-      "qsos": 2209
+      "attempts": 84,
+      "activations": 82,
+      "qsos": 2226
     },
     {
       "reference": "US-2870",
-      "attempts": 184,
-      "activations": 179,
-      "qsos": 7014
+      "attempts": 185,
+      "activations": 180,
+      "qsos": 7077
     },
     {
       "reference": "US-2871",
@@ -111,39 +111,39 @@
     },
     {
       "reference": "US-2872",
-      "attempts": 361,
-      "activations": 354,
-      "qsos": 13627
+      "attempts": 362,
+      "activations": 355,
+      "qsos": 13661
     },
     {
       "reference": "US-2873",
-      "attempts": 120,
-      "activations": 117,
-      "qsos": 5019
+      "attempts": 122,
+      "activations": 119,
+      "qsos": 5123
     },
     {
       "reference": "US-2874",
-      "attempts": 178,
-      "activations": 167,
-      "qsos": 6301
+      "attempts": 180,
+      "activations": 169,
+      "qsos": 6377
     },
     {
       "reference": "US-2875",
-      "attempts": 192,
-      "activations": 187,
-      "qsos": 7107
+      "attempts": 193,
+      "activations": 188,
+      "qsos": 7146
     },
     {
       "reference": "US-2876",
-      "attempts": 604,
-      "activations": 566,
-      "qsos": 24593
+      "attempts": 607,
+      "activations": 569,
+      "qsos": 24693
     },
     {
       "reference": "US-2877",
-      "attempts": 195,
-      "activations": 193,
-      "qsos": 7661
+      "attempts": 197,
+      "activations": 195,
+      "qsos": 7712
     },
     {
       "reference": "US-2878",
@@ -153,15 +153,15 @@
     },
     {
       "reference": "US-2879",
-      "attempts": 229,
-      "activations": 216,
-      "qsos": 9550
+      "attempts": 234,
+      "activations": 220,
+      "qsos": 9748
     },
     {
       "reference": "US-2880",
-      "attempts": 165,
-      "activations": 162,
-      "qsos": 5796
+      "attempts": 166,
+      "activations": 163,
+      "qsos": 5826
     },
     {
       "reference": "US-2881",
@@ -171,9 +171,9 @@
     },
     {
       "reference": "US-4582",
-      "attempts": 2909,
-      "activations": 2851,
-      "qsos": 120664
+      "attempts": 2933,
+      "activations": 2874,
+      "qsos": 121452
     },
     {
       "reference": "US-5482",
@@ -195,9 +195,9 @@
     },
     {
       "reference": "US-6979",
-      "attempts": 455,
-      "activations": 450,
-      "qsos": 15558
+      "attempts": 456,
+      "activations": 451,
+      "qsos": 15593
     },
     {
       "reference": "US-6980",
@@ -207,15 +207,15 @@
     },
     {
       "reference": "US-6981",
-      "attempts": 74,
-      "activations": 73,
-      "qsos": 2418
+      "attempts": 76,
+      "activations": 75,
+      "qsos": 2564
     },
     {
       "reference": "US-6982",
-      "attempts": 367,
-      "activations": 366,
-      "qsos": 15489
+      "attempts": 368,
+      "activations": 367,
+      "qsos": 15534
     },
     {
       "reference": "US-6983",
@@ -225,15 +225,15 @@
     },
     {
       "reference": "US-6984",
-      "attempts": 44,
-      "activations": 44,
-      "qsos": 1928
+      "attempts": 45,
+      "activations": 45,
+      "qsos": 2090
     },
     {
       "reference": "US-6985",
-      "attempts": 74,
-      "activations": 71,
-      "qsos": 2628
+      "attempts": 75,
+      "activations": 72,
+      "qsos": 2710
     },
     {
       "reference": "US-6986",
@@ -243,15 +243,15 @@
     },
     {
       "reference": "US-6987",
-      "attempts": 111,
-      "activations": 105,
-      "qsos": 4144
+      "attempts": 113,
+      "activations": 107,
+      "qsos": 4226
     },
     {
       "reference": "US-6988",
-      "attempts": 54,
-      "activations": 49,
-      "qsos": 1482
+      "attempts": 55,
+      "activations": 50,
+      "qsos": 1494
     },
     {
       "reference": "US-6989",
@@ -279,9 +279,9 @@
     },
     {
       "reference": "US-7508",
-      "attempts": 143,
-      "activations": 142,
-      "qsos": 4276
+      "attempts": 146,
+      "activations": 145,
+      "qsos": 4442
     },
     {
       "reference": "US-7518",
@@ -291,15 +291,15 @@
     },
     {
       "reference": "US-7714",
-      "attempts": 121,
-      "activations": 120,
-      "qsos": 4962
+      "attempts": 122,
+      "activations": 121,
+      "qsos": 5022
     },
     {
       "reference": "US-7715",
-      "attempts": 81,
-      "activations": 81,
-      "qsos": 3034
+      "attempts": 85,
+      "activations": 84,
+      "qsos": 3176
     },
     {
       "reference": "US-7716",
@@ -321,9 +321,9 @@
     },
     {
       "reference": "US-7719",
-      "attempts": 128,
-      "activations": 121,
-      "qsos": 2840
+      "attempts": 139,
+      "activations": 131,
+      "qsos": 2993
     },
     {
       "reference": "US-7720",
@@ -363,9 +363,9 @@
     },
     {
       "reference": "US-8293",
-      "attempts": 150,
-      "activations": 144,
-      "qsos": 7339
+      "attempts": 151,
+      "activations": 145,
+      "qsos": 7362
     }
   ]
 }

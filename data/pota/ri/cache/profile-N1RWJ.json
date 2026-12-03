@@ -9,30 +9,61 @@
   "name": "Robert Jackson",
   "qth": "Providence, RI, USA",
   "sk": 0,
+  "club": false,
   "grid": "FN41fr",
   "gravatar": "ba9860a14193e5bff4c93cdde3608492",
-  "last_upload": "2026-11-20T03:26:12",
+  "last_upload": "2026-11-25T21:59:52",
   "roles": [],
   "stats": {
     "activator": {
-      "activations": 164,
-      "parks": 97,
-      "qsos": 3870
+      "activations": 167,
+      "parks": 98,
+      "qsos": 4117
     },
     "attempts": {
-      "activations": 178,
-      "parks": 98,
-      "qsos": 3930
+      "activations": 181,
+      "parks": 99,
+      "qsos": 4177
     },
     "hunter": {
-      "parks": 664,
-      "qsos": 1112
+      "parks": 681,
+      "qsos": 1154
     },
     "awards": 31,
-    "endorsements": 69
+    "endorsements": 71
   },
   "recent_activity": {
     "activations": [
+      {
+        "date": "2026-11-25",
+        "reference": "US-10543",
+        "park": "Patriots Park State Historic Site",
+        "location": "US-RI",
+        "cw": 61,
+        "data": 0,
+        "phone": 0,
+        "total": 61
+      },
+      {
+        "date": "2026-11-25",
+        "reference": "US-4582",
+        "park": "Washington-Rochambeau Revolutionary Route National Historic Trail",
+        "location": "US-RI",
+        "cw": 61,
+        "data": 0,
+        "phone": 0,
+        "total": 61
+      },
+      {
+        "date": "2026-11-25",
+        "reference": "US-10541",
+        "park": "Gull Cove State Recreation Area",
+        "location": "US-RI",
+        "cw": 83,
+        "data": 0,
+        "phone": 42,
+        "total": 125
+      },
       {
         "date": "2026-11-19",
         "reference": "US-6992",
@@ -252,263 +283,233 @@
         "data": 0,
         "phone": 27,
         "total": 27
-      },
-      {
-        "date": "2026-09-03",
-        "reference": "US-6992",
-        "park": "JL Curran State Park",
-        "location": "US-RI",
-        "cw": 4,
-        "data": 0,
-        "phone": 0,
-        "total": 4
-      },
-      {
-        "date": "2026-08-28",
-        "reference": "US-1196",
-        "park": "San Bruno Mountain State Park",
-        "location": "US-CA",
-        "cw": 14,
-        "data": 0,
-        "phone": 0,
-        "total": 14
-      },
-      {
-        "date": "2026-08-28",
-        "reference": "US-0757",
-        "park": "San Francisco Maritime National Historical Park",
-        "location": "US-CA",
-        "cw": 11,
-        "data": 0,
-        "phone": 0,
-        "total": 11
       }
     ],
     "hunter_qsos": [
       {
-        "date": "2026-11-20T21:17:29",
-        "callsign": "AC9M",
+        "date": "2026-12-03T15:08:24",
+        "callsign": "N1BS",
         "band": "40M",
         "mode": "CW",
-        "reference": "US-2265",
-        "park": "Potato Creek State Park",
-        "location": "US-IN"
-      },
-      {
-        "date": "2026-11-20T20:39:20",
-        "callsign": "AC9M",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-2265",
-        "park": "Potato Creek State Park",
-        "location": "US-IN"
-      },
-      {
-        "date": "2026-11-20T20:04:58",
-        "callsign": "KF8FCC",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-13184",
-        "park": "Iron Belle State Trail",
-        "location": "US-MI"
-      },
-      {
-        "date": "2026-11-20T18:27:59",
-        "callsign": "W4LOO",
-        "band": "15M",
-        "mode": "CW",
-        "reference": "US-1872",
-        "park": "Fort Pierce Inlet State Park",
-        "location": "US-FL"
-      },
-      {
-        "date": "2026-11-20T17:57:00",
-        "callsign": "IK2JTU",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "IT-0821",
-        "park": "Parco delle Colline di Brescia Other Conservation Area",
-        "location": "IT-LM"
-      },
-      {
-        "date": "2026-11-20T17:53:32",
-        "callsign": "KE0VIM",
-        "band": "40M",
-        "mode": "CW",
-        "reference": "US-0696",
-        "park": "New River Gorge National Park",
-        "location": "US-WV"
-      },
-      {
-        "date": "2026-11-20T17:48:56",
-        "callsign": "W4LOO",
-        "band": "17M",
-        "mode": "CW",
-        "reference": "US-1872",
-        "park": "Fort Pierce Inlet State Park",
-        "location": "US-FL"
-      },
-      {
-        "date": "2026-11-20T17:46:48",
-        "callsign": "NM3A",
-        "band": "40M",
-        "mode": "CW",
-        "reference": "US-1409",
-        "park": "Raccoon Creek State Park",
-        "location": "US-PA"
-      },
-      {
-        "date": "2026-11-20T17:36:06",
-        "callsign": "KE0VIM",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-0696",
-        "park": "New River Gorge National Park",
-        "location": "US-WV"
-      },
-      {
-        "date": "2026-11-20T17:30:09",
-        "callsign": "AC9M",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-4195",
-        "park": "Dunes State Nature Preserve",
-        "location": "US-IN"
-      },
-      {
-        "date": "2026-11-20T17:30:09",
-        "callsign": "AC9M",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-2258",
-        "park": "Indiana Dunes State Park",
-        "location": "US-IN"
-      },
-      {
-        "date": "2026-11-20T17:23:06",
-        "callsign": "K5OHY",
-        "band": "15M",
-        "mode": "CW",
-        "reference": "US-2989",
-        "park": "Big Spring State Park",
-        "location": "US-TX"
-      },
-      {
-        "date": "2026-11-20T17:16:07",
-        "callsign": "AC9M",
-        "band": "17M",
-        "mode": "CW",
-        "reference": "US-2258",
-        "park": "Indiana Dunes State Park",
-        "location": "US-IN"
-      },
-      {
-        "date": "2026-11-20T17:16:07",
-        "callsign": "AC9M",
-        "band": "17M",
-        "mode": "CW",
-        "reference": "US-4195",
-        "park": "Dunes State Nature Preserve",
-        "location": "US-IN"
-      },
-      {
-        "date": "2026-11-20T16:41:00",
-        "callsign": "K4TNE",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-6929",
-        "park": "Neuse River State Game Land",
-        "location": "US-NC"
-      },
-      {
-        "date": "2026-11-18T23:33:38",
-        "callsign": "WB0RLJ",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-4011",
-        "park": "Chalco Hills State Recreation Area",
-        "location": "US-NE"
-      },
-      {
-        "date": "2026-11-18T22:35:28",
-        "callsign": "K5OHY",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-10272",
-        "park": "Bush Family Home State Historic Site",
-        "location": "US-TX"
-      },
-      {
-        "date": "2026-11-18T01:13:00",
-        "callsign": "AB9CA",
-        "band": "40M",
-        "mode": "CW",
-        "reference": "US-12203",
-        "park": "Lake Mary Crawford State Fishing Lake",
-        "location": "US-MS"
-      },
-      {
-        "date": "2026-11-17T21:36:03",
-        "callsign": "WB0RLJ",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-4011",
-        "park": "Chalco Hills State Recreation Area",
-        "location": "US-NE"
-      },
-      {
-        "date": "2026-11-17T21:33:00",
-        "callsign": "K3ES",
-        "band": "40M",
-        "mode": "CW",
-        "reference": "US-0619",
-        "park": "Allegheny National Forest",
-        "location": "US-PA"
-      },
-      {
-        "date": "2026-11-17T21:31:00",
-        "callsign": "K4ZGB",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-3693",
-        "park": "Hollins Wildlife Management Area",
-        "location": "US-AL"
-      },
-      {
-        "date": "2026-11-17T21:30:33",
-        "callsign": "KA1UUM",
-        "band": "40M",
-        "mode": "CW",
-        "reference": "US-4954",
-        "park": "Russell-Shea State Forest",
-        "location": "US-NH"
-      },
-      {
-        "date": "2026-11-17T19:34:00",
-        "callsign": "NX9T",
-        "band": "20M",
-        "mode": "CW",
-        "reference": "US-4853",
-        "park": "Clemmons Educational State Forest",
-        "location": "US-NC"
-      },
-      {
-        "date": "2026-11-16T17:26:53",
-        "callsign": "K1NW",
-        "band": "30M",
-        "mode": "CW",
-        "reference": "US-6981",
-        "park": "Great Swamp Wildlife Management Area",
+        "reference": "US-7715",
+        "park": "Durfee Hill Wildlife Management Area",
         "location": "US-RI"
       },
       {
-        "date": "2026-11-15T19:28:04",
-        "callsign": "W1WC",
+        "date": "2026-12-02T17:18:45",
+        "callsign": "AE0YM",
         "band": "20M",
         "mode": "CW",
-        "reference": "US-12962",
-        "park": "TVA Veterans Park Regional Park",
-        "location": "US-AL"
+        "reference": "US-5657",
+        "park": "Standing Bear Lake State Recreation Area",
+        "location": "US-NE"
+      },
+      {
+        "date": "2026-12-01T12:37:53",
+        "callsign": "WB3DFT",
+        "band": "40M",
+        "mode": "PHONE",
+        "reference": "US-1419",
+        "park": "Sand Bridge State Park",
+        "location": "US-PA"
+      },
+      {
+        "date": "2026-12-01T12:36:00",
+        "callsign": "K2JVB",
+        "band": "40M",
+        "mode": "CW",
+        "reference": "US-13455",
+        "park": "Eastport Pine Barrens State Forest",
+        "location": "US-NY"
+      },
+      {
+        "date": "2026-11-30T20:02:27",
+        "callsign": "N8JMS",
+        "band": "40M",
+        "mode": "CW",
+        "reference": "US-1973",
+        "park": "Madison Lake State Park",
+        "location": "US-OH"
+      },
+      {
+        "date": "2026-11-30T19:36:57",
+        "callsign": "N4EL",
+        "band": "20M",
+        "mode": "CW",
+        "reference": "US-4239",
+        "park": "North Country Trail National Scenic Trail",
+        "location": "US-OH"
+      },
+      {
+        "date": "2026-11-29T18:17:50",
+        "callsign": "KF8CNK",
+        "band": "30M",
+        "mode": "CW",
+        "reference": "US-9479",
+        "park": "Mallard Club State Wildlife Area",
+        "location": "US-OH"
+      },
+      {
+        "date": "2026-11-27T20:07:09",
+        "callsign": "KO4FX",
+        "band": "20M",
+        "mode": "PHONE",
+        "reference": "US-0708",
+        "park": "Stones River National Battlefield",
+        "location": "US-TN"
+      },
+      {
+        "date": "2026-11-27T20:05:42",
+        "callsign": "KE0MPS",
+        "band": "17M",
+        "mode": "PHONE",
+        "reference": "US-11980",
+        "park": "Bethel Wildlife Management Area",
+        "location": "US-MN"
+      },
+      {
+        "date": "2026-11-25T21:50:07",
+        "callsign": "KE9GNN",
+        "band": "40M",
+        "mode": "CW",
+        "reference": "US-1001",
+        "park": "James Pate Philip State Park",
+        "location": "US-IL"
+      },
+      {
+        "date": "2026-11-25T21:13:47",
+        "callsign": "KO2C",
+        "band": "40M",
+        "mode": "CW",
+        "reference": "US-6532",
+        "park": "Erie Canalway Corridor National Heritage Area",
+        "location": "US-NY"
+      },
+      {
+        "date": "2026-11-25T21:13:47",
+        "callsign": "KO2C",
+        "band": "40M",
+        "mode": "CW",
+        "reference": "US-2023",
+        "park": "Buttermilk Falls State Park",
+        "location": "US-NY"
+      },
+      {
+        "date": "2026-11-25T21:05:55",
+        "callsign": "KN3A",
+        "band": "40M",
+        "mode": "CW",
+        "reference": "US-1418",
+        "park": "Samuel S Lewis State Park",
+        "location": "US-PA"
+      },
+      {
+        "date": "2026-11-25T21:03:26",
+        "callsign": "WG8X",
+        "band": "40M",
+        "mode": "CW",
+        "reference": "US-9473",
+        "park": "Lake Park State Wildlife Area",
+        "location": "US-OH"
+      },
+      {
+        "date": "2026-11-25T18:31:11",
+        "callsign": "N0IJK",
+        "band": "17M",
+        "mode": "CW",
+        "reference": "US-1225",
+        "park": "Lake Pueblo State Park",
+        "location": "US-CO"
+      },
+      {
+        "date": "2026-11-25T18:07:00",
+        "callsign": "K8VIC",
+        "band": "20M",
+        "mode": "PHONE",
+        "reference": "US-9488",
+        "park": "North Turkeyfoot State Wildlife Area",
+        "location": "US-OH"
+      },
+      {
+        "date": "2026-11-25T17:59:00",
+        "callsign": "KD9ITZ",
+        "band": "20M",
+        "mode": "PHONE",
+        "reference": "US-4509",
+        "park": "Nantahala National Forest",
+        "location": "US-NC"
+      },
+      {
+        "date": "2026-11-25T17:16:43",
+        "callsign": "N8JMS",
+        "band": "20M",
+        "mode": "CW",
+        "reference": "US-1973",
+        "park": "Madison Lake State Park",
+        "location": "US-OH"
+      },
+      {
+        "date": "2026-11-25T17:09:17",
+        "callsign": "KO4FX",
+        "band": "20M",
+        "mode": "CW",
+        "reference": "US-0708",
+        "park": "Stones River National Battlefield",
+        "location": "US-TN"
+      },
+      {
+        "date": "2026-11-25T16:37:44",
+        "callsign": "K1NW",
+        "band": "20M",
+        "mode": "CW",
+        "reference": "US-0517",
+        "park": "Trustom Pond National Wildlife Refuge",
+        "location": "US-RI"
+      },
+      {
+        "date": "2026-11-25T16:01:00",
+        "callsign": "AA9OM",
+        "band": "20M",
+        "mode": "CW",
+        "reference": "US-2933",
+        "park": "Booker T Washington State Park",
+        "location": "US-TN"
+      },
+      {
+        "date": "2026-11-24T23:03:39",
+        "callsign": "N5MUN",
+        "band": "20M",
+        "mode": "PHONE",
+        "reference": "US-0249",
+        "park": "Merritt Island National Wildlife Refuge",
+        "location": "US-FL"
+      },
+      {
+        "date": "2026-11-24T19:27:34",
+        "callsign": "W8XAL",
+        "band": "20M",
+        "mode": "CW",
+        "reference": "US-1933",
+        "park": "Alum Creek State Park",
+        "location": "US-OH"
+      },
+      {
+        "date": "2026-11-24T19:19:04",
+        "callsign": "WA9VFD",
+        "band": "20M",
+        "mode": "CW",
+        "reference": "US-6856",
+        "park": "Zebulon B. Vance Birthplace State Historic Site",
+        "location": "US-NC"
+      },
+      {
+        "date": "2026-11-24T19:10:32",
+        "callsign": "KI7LPT",
+        "band": "15M",
+        "mode": "PHONE",
+        "reference": "US-3424",
+        "park": "Ice Age Floods National Geologic Trail",
+        "location": "US-MT"
       }
     ]
   },
@@ -617,12 +618,13 @@
       "name": "Platinum Hunter",
       "granted": "2025-09-26T15:18:01",
       "endorsements": [
+        "17M",
         "20M",
         "40M",
         "CW",
         "PHONE"
       ],
-      "lastEndorsed": "2026-04-27T15:31:58"
+      "lastEndorsed": "2026-11-28T01:01:37"
     },
     {
       "name": "Diamond Hunter",
@@ -682,9 +684,10 @@
       "name": "Stenogyne Kanehoana Hunter",
       "granted": "2026-05-12T22:51:10",
       "endorsements": [
-        "20M"
+        "20M",
+        "PHONE"
       ],
-      "lastEndorsed": "2026-09-13T14:14:31"
+      "lastEndorsed": "2026-11-28T01:01:37"
     },
     {
       "name": "Howells Spectacular Thelypody Hunter",
